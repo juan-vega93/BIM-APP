@@ -1,5 +1,6 @@
 import * as OBC from "@thatopen/components"
 import * as BUI from "@thatopen/ui"
+import * as THREE from "three";
 
 export const createWorld = (components: OBC.Components) => {
   const worlds = components.get(OBC.Worlds);
@@ -11,7 +12,7 @@ export const createWorld = (components: OBC.Components) => {
 
   world.scene = new OBC.SimpleScene(components);
   world.scene.setup();
-  world.scene.three.background = null; // just to have transparent background
+  world.scene.three.background = null;
 
   const viewport = BUI.Component.create<BUI.Viewport>(
     () => {

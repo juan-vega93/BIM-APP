@@ -22,6 +22,7 @@
     "@thatopen/components-front": "^3.4.3",
     "@thatopen/fragments": "^3.4.5",
     "@thatopen/ui": "^3.3.7",
+    "@thatopen/ui-obc": "^3.4.2",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "react-router-dom": "7.17.0",
